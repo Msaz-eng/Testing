@@ -1,10 +1,10 @@
 // 1. Store variables
-let userName = "Alex";
+let userName = "didy";
 let score = 10 + 5;
 
 // 2. Create a reusable function
 function makeMessage(name, points) {
-    return `Hello, ${name}! Your score is ${points+1}.`;
+    return `Hello, ${name}! Your score`;
 }
 
 // 3. Update multiple HTML elements
