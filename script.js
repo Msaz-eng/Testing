@@ -4,7 +4,7 @@ let score = 10 + 5;
 
 // 2. Create a reusable function
 function makeMessage(name, points) {
-    return `Hello, ${name}! Your score is ${points}.`;
+    return `Hello, ${name}! Your score is ${points+1}.`;
 }
 
 // 3. Update multiple HTML elements
