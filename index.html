@@ -325,54 +325,40 @@ h1:focus{outline:none}
 @media(max-width:1180px){.links{background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}}
 @media(prefers-reduced-motion:reduce){.lq .bl,.lq .pane,.lq .pane::after,.blobs i{animation:none}}
 
-/* ---------- key points + endorsements ---------- */
-.kp-motto{font:700 clamp(22px,2.6vw,30px)/1.3 Sora,sans-serif;text-align:center;margin-bottom:32px;text-wrap:balance}
-.kp-motto span:nth-child(2){color:var(--purple)}
-.kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.kpc{border:1px solid var(--line);border-radius:20px;padding:24px 26px;background:var(--bg)}
-.kpc.wide{grid-column:1/-1}
-.kpc h3{font-size:18px;color:var(--purple);margin-bottom:12px}
-.kpc p{color:var(--mute);margin:0 0 12px}.kpc p:last-child{margin:0}
-.kpc b{color:var(--ink);font-weight:600}
-.kpc ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
-.kpc li{position:relative;padding-left:20px;color:var(--mute)}
-.kpc li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--orchid)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{padding:6px 14px;border-radius:999px;background:var(--soft);color:var(--purple);font-weight:600;font-size:14px;border:1px solid var(--line)}
-.kp-team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
-.kp-team div{padding:12px 14px;border-radius:14px;background:var(--soft)}
-.kp-team b{display:block}.kp-team span{font-size:14px;color:var(--mute)}
-@media(max-width:760px){.kp{grid-template-columns:1fr}}
-.endorse{margin-top:40px;border-radius:26px;padding:clamp(24px,4vw,40px);background:var(--plum);color:#fff;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
-.endorse::before{content:"";position:absolute;right:-80px;top:-100px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(154,85,212,.6),transparent 70%);animation:float2 9s ease-in-out infinite}
-.endorse>*{position:relative}
-.en-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start;margin-bottom:20px}
-.en-head h2{margin-bottom:6px}.en-head p{color:#e2d6f0;margin:0}
-.en-count{text-align:center;padding:12px 20px;border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(10px)}
-.en-count b{display:block;font:700 34px/1.1 Sora,sans-serif}.en-count span{font-size:13px;color:#e2d6f0}
-.en-count.bump b{animation:tick .6s}
-.en-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.en-form .full{grid-column:1/-1}
-.en-form label{display:grid;gap:6px;font-weight:500;font-size:15px;color:#f1e9fa}
-.en-form input,.en-form textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:14px;min-height:46px;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px)}
-.en-form textarea{min-height:96px;resize:vertical}
-.en-form input::placeholder,.en-form textarea::placeholder{color:rgba(255,255,255,.55)}
-.en-form input:focus-visible,.en-form textarea:focus-visible{outline:3px solid var(--leaf);outline-offset:1px}
-.en-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.endorse .btn.main{background:#fff;color:var(--plum)}
-.en-err{color:#ffd2dc;font-weight:500;font-size:14px}
-.en-thanks{display:none;margin-top:14px;padding:12px 16px;border-radius:14px;background:rgba(168,188,76,.25);border:1px solid rgba(168,188,76,.5);font-weight:500}
-.en-thanks.show{display:block;animation:fadeup .5s}
-.en-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px;margin-top:20px}
-.en-item{position:relative;padding:16px 18px;border-radius:16px;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.22);animation:fadeup .5s}
-.en-item b{display:block}.en-item span{display:block;font-size:13px;color:#e2d6f0}
-.en-item p{margin:8px 0 0;font-size:15px;color:#f4eefb}
-.en-x{position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:transparent;color:#e2d6f0;font-size:18px;cursor:pointer}
-.en-x:hover{background:rgba(255,255,255,.12)}
-.endorse .note{color:#d6c7ea;margin:16px 0 0}
-.en-cta{margin:0 0 8px}
-#en-wall{margin:0 0 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
-@media(max-width:600px){.en-form{grid-template-columns:1fr}}
+/* why cards */
+.whys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.why{border:1px solid var(--line);border-radius:20px;padding:28px 26px;background:var(--bg);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+.why:hover{box-shadow:0 18px 40px -24px rgba(60,18,92,.5);border-color:var(--lav)}
+.why .ri{margin-bottom:18px}
+.why:hover .ri{transform:rotate(-6deg) scale(1.06)}
+.why h3{font-size:19px;margin-bottom:8px}
+.why p{color:var(--mute);margin:0}
+@media(max-width:900px){.whys{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.whys{grid-template-columns:1fr}}
+
+/* crisis flow */
+.crisis.second{margin-top:64px;padding-top:56px;border-top:1px solid var(--line)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:f}
+.fl{position:relative;border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--bg);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+.fl:hover{box-shadow:0 18px 40px -24px rgba(60,18,92,.5);border-color:var(--lav)}
+.fl:not(:last-child)::after{content:"";position:absolute;top:44px;right:-13px;width:10px;height:10px;border-top:2px solid var(--orchid);border-right:2px solid var(--orchid);transform:rotate(45deg);z-index:2}
+.fh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.fnum{font:700 30px/1 Sora,sans-serif;color:color-mix(in srgb,var(--purple) 22%,transparent)}
+.fl h3{font-size:18px;margin-bottom:6px}
+.fl p{margin:0;color:var(--mute);font-size:15px}
+.fl:hover .ri{transform:rotate(-6deg) scale(1.06)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.fl:nth-child(2)::after{display:none}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}.fl::after{display:none}}
+
+/* endorsement quotes */
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.quotes .quote{margin:0;padding:52px 30px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.quotes .quote::before{top:14px;left:28px;font-size:72px;color:var(--orchid);opacity:.45}
+.quotes blockquote{margin:0}
+.quotes blockquote p{font-size:clamp(17px,1.5vw,19px);line-height:1.6;color:var(--ink);margin:0}
+.quotes figcaption{display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px}
+.qa{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 16px Sora,sans-serif;background:radial-gradient(circle at 30% 25%,#d2a8f2 0,#9a55d4 30%,#4a1870 75%);box-shadow:0 8px 16px -8px rgba(60,18,92,.8)}
+@media(max-width:760px){.quotes{grid-template-columns:1fr}}
 
 /* page swap + reveal */
 .page{display:none}
@@ -575,13 +561,15 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
 
 <!-- ===================== WHY PURPLE NATION ===================== -->
 <section class="page" id="p-why-purple-nation" data-title="Why Purple Nation">
-  <div class="page-head"><div class="wrap"><h1>Why Purple Nation?</h1><p class="lede">What makes us the right choice for Canada.</p></div></div>
+  <div class="page-head"><div class="wrap"><h1>Why Purple Nation?</h1><p class="lede">What makes us different from every other party.</p></div></div>
   <div class="band"><div class="wrap">
-    <div class="grid">
-      <div class="card rv"><div class="num">Loyalty</div><h3>We stand by Canadians</h3><p>Explain this reason here.</p></div>
-      <div class="card rv"><div class="num">Fairness</div><h3>Everyone gets a fair chance</h3><p>Explain this reason here.</p></div>
-      <div class="card rv"><div class="num">Equality</div><h3>No one is left behind</h3><p>Explain this reason here.</p></div>
-      <div class="card rv"><div class="num">Freedom</div><h3>Your rights, protected</h3><p>Explain this reason here.</p></div>
+    <div class="whys">
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg></div><h3>Loyal to our citizens</h3><p>Our focus is on loyalty and the well-being of citizens.</p></article>
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h11M9 12h11M9 19h11"/><path d="m3.5 5 1 1 2-2M3.5 12l1 1 2-2M3.5 19l1 1 2-2"/></svg></div><h3>Organized, with a clear plan</h3><p>We are an organized party with a clear plan for leading the country.</p></article>
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.9V16h5v-.2c0-.8.4-1.5 1-1.9A6 6 0 0 0 12 3z"/></svg></div><h3>Innovative crisis solutions</h3><p>We have innovative solutions to the crises we face, turning them into advantages.</p></article>
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7M15 7h5v5"/></svg></div><h3>Real benefits for all</h3><p>Our promises and goals will significantly benefit both citizens and the government.</p></article>
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div><h3>Realistic thinking</h3><p>We think realistically about what is best for the country and its citizens.</p></article>
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></div><h3>Free to speak your mind</h3><p>We are a liberal-focused party that lets citizens express their thoughts and emotions.</p></article>
     </div>
   </div></div>
 </section>
@@ -609,85 +597,31 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
       </div>
     </article>
 
-    <article class="crisis soon rv">
-      <span class="cn">Crisis #__</span><h2>Second crisis coming soon</h2><p>Add the details of your second crisis here.</p>
-    </article>
-  </div></div>
-</section>
-
-<!-- ===================== KEY POINTS ===================== -->
-<section class="page" id="p-key-points" data-title="Key Points">
-  <div class="page-head"><div class="wrap"><h1>Key points</h1><p class="lede">Everything Purple Nation stands for, on one page. Read it over, then add your endorsement.</p></div></div>
-  <div class="band"><div class="wrap">
-    <div class="kp-motto rv"><span>Health out of Zombies.</span> <span>Health in your Heart.</span> <span>Money for All.</span></div>
-    <div class="kp">
-      <section class="kpc rv">
-        <h3>Who we are</h3>
-        <p>A welcoming party, here for the people and focused on the issues that really matter. Built on four values:</p>
-        <div class="chips"><span>Loyalty</span><span>Fairness</span><span>Equality</span><span>Freedom</span></div>
-      </section>
-      <section class="kpc rv">
-        <h3>Our goal</h3>
-        <ul>
-          <li><b>Medical response:</b> vaccines for everyone, with women, children and pregnant people first.</li>
-          <li><b>Zombie management:</b> containment zones and research toward a cure.</li>
-          <li><b>Resource distribution:</b> fair rationing of food and supplies.</li>
-          <li><b>Public safety:</b> guarded borders and emergency bunkers.</li>
-        </ul>
-      </section>
-      <section class="kpc rv">
-        <h3>Our promises</h3>
-        <ul>
-          <li><b>Immigration:</b> a temporary pause during the crisis, reopening once a cure is found.</li>
-          <li><b>Economy:</b> rebuild the supply chain and create jobs.</li>
-          <li><b>Housing:</b> safe shelters that hold many people.</li>
-          <li><b>Healthcare:</b> more funding and quality care for everyone.</li>
-        </ul>
-      </section>
-      <section class="kpc rv">
-        <h3>Crisis #20: our decision</h3>
-        <p>Zombies avoid bright purple, so we will <b>mass-produce purple clothing</b> and <b>paint shelters bright purple</b>, with free distribution and emergency clothing stations.</p>
-      </section>
-      <section class="kpc wide rv">
-        <h3>Your leaders</h3>
-        <div class="kp-team">
-          <div><b>Mahadi Khan</b><span>Party Leader</span></div>
-          <div><b>Cooper McDonald</b><span>Campaign Manager</span></div>
-          <div><b>Saeed Zafar</b><span>Policy Director</span></div>
-          <div><b>Oscar Tang</b><span>Communications Director</span></div>
-          <div><b>Baltejas Randhawa</b><span>Survival Advisor</span></div>
-        </div>
-      </section>
-    </div>
-
-    <div class="endorse rv" id="endorse">
-      <div class="en-head">
-        <div><h2>Endorse Purple Nation</h2><p>Agree with our plan? Add your name to show your support.</p></div>
-        <div class="en-count"><b id="en-num">0</b><span id="en-word">endorsements</span></div>
+    <article class="crisis second">
+      <div class="ch rv"><span class="cn">Crisis #19</span><h2>Getting supplies to everyone</h2></div>
+      <div class="decision rv">
+        <span class="cl">Our response</span>
+        <p>We will keep supplies safely <strong>stored</strong>, send them out in <strong>waves every two weeks</strong>, and make sure every region gets what it needs.</p>
       </div>
-      <form id="en-form" class="en-form" novalidate>
-        <label>Your name<input id="en-name" maxlength="60" autocomplete="name" required placeholder="e.g. Ms. Patel"></label>
-        <label>Who you are<input id="en-role" maxlength="60" placeholder="e.g. Civics teacher"></label>
-        <label class="full">Your message (optional)<textarea id="en-msg" maxlength="220" placeholder="Why do you support Purple Nation?"></textarea></label>
-        <div class="full en-actions"><button class="btn main" type="submit">Endorse Purple Nation</button><span class="en-err" id="en-err" role="alert"></span></div>
-      </form>
-      <div class="en-thanks" id="en-thanks" role="status"></div>
-      <div class="en-list" id="en-list"></div>
-      <p class="note">Endorsements are saved in this browser, so they show up on this device.</p>
-    </div>
+      <ol class="flow">
+        <li class="fl rv"><div class="fh"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></svg></div><span class="fnum">1</span></div><h3>Store</h3><p>Supplies stay stored and saved until they are sent out.</p></li>
+        <li class="fl rv"><div class="fh"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><span class="fnum">2</span></div><h3>Send in waves</h3><p>Every two weeks, a portion of the resources goes to each region's distributors, who decide where it goes from there.</p></li>
+        <li class="fl rv"><div class="fh"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l5-3v15M9 21V4l6 3v14M15 21v-9l5 2v7M2 21h20"/></svg></div><span class="fnum">3</span></div><h3>Prioritize</h3><p>Densely populated areas get priority for the resources.</p></li>
+        <li class="fl rv"><div class="fh"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><span class="fnum">4</span></div><h3>Redistribute</h3><p>If another area is in urgent need, resources are sent from storage on request.</p></li>
+      </ol>
+    </article>
   </div></div>
 </section>
 
 <!-- ===================== ENDORSEMENTS ===================== -->
 <section class="page" id="p-endorsements" data-title="Endorsements">
-  <div class="page-head"><div class="wrap"><h1>Endorsements</h1><p class="lede">Who supports Purple Nation.</p></div></div>
+  <div class="page-head"><div class="wrap"><h1>Endorsements</h1><p class="lede">What people are saying about Purple Nation.</p></div></div>
   <div class="band"><div class="wrap">
-    <div class="grid" id="en-wall" hidden></div>
-    <p class="en-cta"><button type="button" class="btn main" data-go="key-points">Read our key points and endorse us</button></p>
-    <div class="grid">
-      <div class="card quote rv"><p>Write the endorsement quote here.</p><cite>Endorser name<span>Who they are</span></cite></div>
-      <div class="card quote rv"><p>Write the endorsement quote here.</p><cite>Endorser name<span>Who they are</span></cite></div>
-      <div class="card quote rv"><p>Write the endorsement quote here.</p><cite>Endorser name<span>Who they are</span></cite></div>
+    <div class="quotes">
+      <figure class="card quote rv"><blockquote><p>This party has amazing ideas that will benefit the people, and the knowledge and experience to follow through! I believe in them and wholeheartedly endorse them.</p></blockquote><figcaption><span class="qa">J</span>Ms. Jaswal</figcaption></figure>
+      <figure class="card quote rv"><blockquote><p>This party has some great promises and ideas to help the country as a whole. They have valuable ideas and would support them.</p></blockquote><figcaption><span class="qa">M</span>Mr. McFradgen</figcaption></figure>
+      <figure class="card quote rv"><blockquote><p>The Purple Party has the best path forward for all people out of this difficult time. They have my full and undivided support.</p></blockquote><figcaption><span class="qa">T</span>Mr. Temporal</figcaption></figure>
+      <figure class="card quote rv"><blockquote><p>This party has thought of very vital solutions that I would be grateful for given those dire circumstances. I would endorse this party and hope they win the election!</p></blockquote><figcaption><span class="qa">M</span>Mr. Maharaj</figcaption></figure>
     </div>
   </div></div>
 </section>
@@ -802,7 +736,7 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
   }
 
   /* ---------- liquid glass: page-head icon panes ---------- */
-  const paneIcons={"our-goal": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/>", "our-promises": "<path d=\"M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"m8.5 12 2.5 2.5 4.5-5\"/>", "your-leaders": "<circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M15.5 14.2A5 5 0 0 1 21 19\"/>", "why-purple-nation": "<path d=\"m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z\"/>", "adaptation-to-crisis": "<path d=\"M21 12a9 9 0 1 1-3-6.7L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M12 8v4l2.5 2\"/>", "key-points": "<path d=\"M9 6h11M9 12h11M9 18h11\"/><path d=\"m3.5 6 1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2\"/>", "endorsements": "<path d=\"M7 11V20H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7\"/>"};
+  const paneIcons={"our-goal": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/>", "our-promises": "<path d=\"M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"m8.5 12 2.5 2.5 4.5-5\"/>", "your-leaders": "<circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M15.5 14.2A5 5 0 0 1 21 19\"/>", "why-purple-nation": "<path d=\"m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z\"/>", "adaptation-to-crisis": "<path d=\"M21 12a9 9 0 1 1-3-6.7L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M12 8v4l2.5 2\"/>", "endorsements": "<path d=\"M7 11V20H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7\"/>"};
   document.querySelectorAll('.page-head').forEach(h=>{
     const id=h.closest('.page').id.slice(2),d=paneIcons[id]||paneIcons['our-goal'];
     h.insertAdjacentHTML('beforeend',`<div class="lq" aria-hidden="true"><span class="bl"></span><span class="bl"></span><span class="bl"></span><div class="pane"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${d}</svg></div></div>`);
@@ -811,7 +745,7 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
   /* ---------- 3D: cards tilt toward the mouse ---------- */
   const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(matchMedia('(hover: hover)').matches&&!calm){
-    document.querySelectorAll('.goal,.card,.resp,.step,.kpi,.stat,.cbox,.panel').forEach(el=>{
+    document.querySelectorAll('.goal,.card,.resp,.step,.kpi,.stat,.cbox,.panel,.why,.fl').forEach(el=>{
       el.classList.add('tilt');
       el.addEventListener('pointermove',e=>{
         const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
@@ -867,35 +801,6 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
   bars.innerHTML=work.map(([n,p])=>`<div class="bar"><div class="bl"><span>${n}</span><b>${p}%</b></div><div class="tr"><div class="fl" data-p="${p}"></div></div></div>`).join('');
   const barIO=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){bars.querySelectorAll('.fl').forEach((f,i)=>setTimeout(()=>f.style.width=f.dataset.p+'%',i*120))}else{bars.querySelectorAll('.fl').forEach(f=>f.style.width=0)}})},{threshold:.3});
   barIO.observe(bars);
-  /* ---------- endorsements (saved in this browser) ---------- */
-  const EN_KEY='purple-nation-endorsements';
-  let ens=[];try{ens=JSON.parse(localStorage.getItem(EN_KEY)||'[]');if(!Array.isArray(ens))ens=[]}catch(e){ens=[]}
-  const enSave=()=>{try{localStorage.setItem(EN_KEY,JSON.stringify(ens))}catch(e){}};
-  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  function enRender(bump){
-    const n=ens.length,num=document.getElementById('en-num'),cnt=num.parentElement;
-    num.textContent=n;document.getElementById('en-word').textContent=n===1?'endorsement':'endorsements';
-    if(bump){cnt.classList.remove('bump');void cnt.offsetWidth;cnt.classList.add('bump')}
-    document.getElementById('en-list').innerHTML=ens.map((e,i)=>`<div class="en-item"><button type="button" class="en-x" data-del="${i}" aria-label="Remove endorsement from ${esc(e.name)}">×</button><b>${esc(e.name)}</b>${e.role?`<span>${esc(e.role)}</span>`:''}${e.msg?`<p>${esc(e.msg)}</p>`:''}</div>`).join('');
-    const wall=document.getElementById('en-wall');
-    wall.hidden=!n;
-    wall.innerHTML=ens.map(e=>`<div class="card quote in"><p>${esc(e.msg||'I endorse Purple Nation.')}</p><cite>${esc(e.name)}<span>${esc(e.role||'Supporter')}</span></cite></div>`).join('');
-  }
-  document.getElementById('en-form').addEventListener('submit',ev=>{
-    ev.preventDefault();
-    const name=document.getElementById('en-name').value.trim(),role=document.getElementById('en-role').value.trim(),msg=document.getElementById('en-msg').value.trim();
-    const err=document.getElementById('en-err');
-    if(!name){err.textContent='Please add your name first.';document.getElementById('en-name').focus();return}
-    err.textContent='';
-    ens.unshift({name,role,msg,at:Date.now()});enSave();enRender(true);
-    ev.target.reset();
-    const th=document.getElementById('en-thanks');th.textContent=`Thank you, ${name}! Your endorsement has been added.`;th.classList.remove('show');void th.offsetWidth;th.classList.add('show');
-  });
-  document.getElementById('en-list').addEventListener('click',ev=>{
-    const b=ev.target.closest('[data-del]');if(!b)return;
-    ens.splice(+b.dataset.del,1);enSave();enRender(false);
-  });
-  enRender(false);
 }
 </script>
 </body>
