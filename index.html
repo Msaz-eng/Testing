@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -358,7 +359,8 @@ h1:focus{outline:none}
 .quotes blockquote p{font-size:clamp(17px,1.5vw,19px);line-height:1.6;color:var(--ink);margin:0}
 .quotes figcaption{display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px}
 .qa{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 16px Sora,sans-serif;background:radial-gradient(circle at 30% 25%,#d2a8f2 0,#9a55d4 30%,#4a1870 75%);box-shadow:0 8px 16px -8px rgba(60,18,92,.8)}
-@media(max-width:760px){.quotes{grid-template-columns:1fr}}
+.quotes .quote:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 10px);justify-self:center}
+@media(max-width:760px){.quotes{grid-template-columns:1fr}.quotes .quote:last-child:nth-child(odd){width:auto}}
 
 /* political spectrum */
 .spec-head{text-align:center;max-width:640px;margin:0 auto 12px}
@@ -694,6 +696,7 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
       <figure class="card quote rv"><blockquote><p>This party has thought of very vital solutions that I would be grateful for given those dire circumstances. I would endorse this party and hope they win the election!</p></blockquote><figcaption><span class="qa">M</span>Mr. Maharaj</figcaption></figure>
       <figure class="card quote rv"><blockquote><p>I support this party and all their goals and promises. I support this party throughout the election.</p></blockquote><figcaption><span class="qa">L</span>Mr. Law</figcaption></figure>
       <figure class="card quote rv"><blockquote><p>This party has some good goals and promises which I support.</p></blockquote><figcaption><span class="qa">S</span>Ms. Shpit</figcaption></figure>
+      <figure class="card quote rv"><blockquote><p>I’m in.</p></blockquote><figcaption><span class="qa">O</span>Mr. Osborne</figcaption></figure>
     </div>
   </div></div>
 </section>
@@ -877,7 +880,4 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
 </script>
 </body>
 </html>
-}
-</script>
-</body>
-</html>
+Displaying Index final hope so.html.
