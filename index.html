@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -410,6 +409,21 @@ h1:focus{outline:none}
 }
 @media(prefers-reduced-motion:reduce){.spectrum .marker{left:calc(60px + (100% - 120px)*.25)}.mk-card,.stop{opacity:1}.fill{transform:none}.mk-pin{height:54px}}
 
+/* bonus rule */
+.splash{position:relative;overflow:hidden;border-radius:26px;min-height:340px;display:grid;align-items:center;padding:clamp(28px,5vw,56px);background:var(--plum);color:#fff;cursor:crosshair;box-shadow:inset 0 1px 0 rgba(255,255,255,.18);margin-bottom:48px;-webkit-user-select:none;user-select:none}
+.sp-text{position:relative;z-index:2;max-width:560px}
+.sp-text h2{font-size:clamp(30px,4vw,46px)}
+.sp-text p{color:#e6d9f5;font-size:18px}
+.sp-hint{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px)}
+.sp-hint::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--leaf);animation:blink 1.6s infinite}
+.splats{position:absolute;inset:0;z-index:1;pointer-events:none}
+.splats svg{position:absolute;overflow:visible;transform:translate(-50%,-50%) scale(0) rotate(var(--r));animation:splat .45s cubic-bezier(.2,1.6,.4,1) forwards;filter:drop-shadow(0 6px 10px rgba(20,4,36,.35))}
+@keyframes splat{to{transform:translate(-50%,-50%) scale(1) rotate(var(--r))}}
+.splats svg.drip path.d{animation:drip 2.4s ease-in .5s forwards}
+@keyframes drip{to{transform:translateY(26px)}}
+.sp-why{margin-bottom:20px}
+.whys.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+
 /* page swap + reveal */
 .page{display:none}
 .page.on{display:block;animation:pagein .55s cubic-bezier(.2,.7,.2,1)}
@@ -685,6 +699,28 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
   </div></div>
 </section>
 
+<!-- ===================== BONUS RULE ===================== -->
+<section class="page" id="p-bonus-rule" data-title="Bonus Rule">
+  <div class="page-head"><div class="wrap"><h1>Bonus rule</h1><p class="lede">One more way Purple Nation keeps Canadians safe, and has a little fun doing it.</p></div></div>
+  <div class="band"><div class="wrap">
+    <div class="splash rv" id="splash">
+      <div class="splats" id="splats" aria-hidden="true"></div>
+      <div class="sp-text">
+        <span class="cn">Bonus fun rule</span>
+        <h2>Purple paintball guns for every citizen.</h2>
+        <p>Every Canadian gets their own purple paintball gun.</p>
+        <span class="sp-hint">Click or tap here to fire some paint</span>
+      </div>
+    </div>
+    <h2 class="sp-why rv">Why it works</h2>
+    <div class="whys">
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Self-defence</h3><p>Every citizen gets a simple way to protect themselves.</p></article>
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.5 3 5 5.5 5 9.5a5 5 0 0 1-10 0C7 8.5 10.5 6 12 3z"/><path d="M10 14a2 2 0 0 0 2 2"/></svg></div><h3>Keeps zombies away</h3><p>Zombies are scared of purple, so the paint defends citizens and keeps whole areas purple.</p></article>
+      <article class="why rv"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg></div><h3>Promotes our party</h3><p>Purple is our party colour, so every splash spreads the Purple Nation name.</p></article>
+    </div>
+  </div></div>
+</section>
+
 <!-- ===================== ENDORSEMENTS ===================== -->
 <section class="page" id="p-endorsements" data-title="Endorsements">
   <div class="page-head"><div class="wrap"><h1>Endorsements</h1><p class="lede">What people are saying about Purple Nation.</p></div></div>
@@ -811,7 +847,7 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
   }
 
   /* ---------- liquid glass: page-head icon panes ---------- */
-  const paneIcons={"our-goal": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/>", "our-promises": "<path d=\"M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"m8.5 12 2.5 2.5 4.5-5\"/>", "your-leaders": "<circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M15.5 14.2A5 5 0 0 1 21 19\"/>", "why-purple-nation": "<path d=\"m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z\"/>", "adaptation-to-crisis": "<path d=\"M21 12a9 9 0 1 1-3-6.7L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M12 8v4l2.5 2\"/>", "endorsements": "<path d=\"M7 11V20H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7\"/>"};
+  const paneIcons={"our-goal": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/>", "our-promises": "<path d=\"M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"m8.5 12 2.5 2.5 4.5-5\"/>", "your-leaders": "<circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M15.5 14.2A5 5 0 0 1 21 19\"/>", "why-purple-nation": "<path d=\"m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z\"/>", "adaptation-to-crisis": "<path d=\"M21 12a9 9 0 1 1-3-6.7L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M12 8v4l2.5 2\"/>", "bonus-rule": "<circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2\"/>", "endorsements": "<path d=\"M7 11V20H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7\"/>"};
   document.querySelectorAll('.page-head').forEach(h=>{
     const id=h.closest('.page').id.slice(2),d=paneIcons[id]||paneIcons['our-goal'];
     h.insertAdjacentHTML('beforeend',`<div class="lq" aria-hidden="true"><span class="bl"></span><span class="bl"></span><span class="bl"></span><div class="pane"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${d}</svg></div></div>`);
@@ -876,8 +912,35 @@ footer b{color:#fff;font:700 17px Sora,sans-serif;display:block}
   bars.innerHTML=work.map(([n,p])=>`<div class="bar"><div class="bl"><span>${n}</span><b>${p}%</b></div><div class="tr"><div class="fl" data-p="${p}"></div></div></div>`).join('');
   const barIO=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){bars.querySelectorAll('.fl').forEach((f,i)=>setTimeout(()=>f.style.width=f.dataset.p+'%',i*120))}else{bars.querySelectorAll('.fl').forEach(f=>f.style.width=0)}})},{threshold:.3});
   barIO.observe(bars);
+  /* ---------- bonus rule: paint splats ---------- */
+  const splash=document.getElementById('splash'),splats=document.getElementById('splats');
+  const paint=['#b46ee6','#9a55d4','#c98ff0','#7b38b3','#d7b0f5'];
+  function splat(x,y,size){
+    const n=22,pts=[];
+    for(let i=0;i<n;i++){const a=i/n*Math.PI*2,r=(i%2?.84:1)*(.72+Math.random()*.28)+(Math.random()<.18?.28:0);pts.push([Math.cos(a)*r*50,Math.sin(a)*r*50])}
+    let d='M'+pts[0].join(',');
+    for(let i=1;i<=n;i++){const p=pts[i%n],q=pts[i-1];d+=` Q${(q[0]*1.12).toFixed(1)},${(q[1]*1.12).toFixed(1)} ${p[0].toFixed(1)},${p[1].toFixed(1)}`}
+    let drops='';
+    for(let i=0;i<5;i++){const a=Math.random()*Math.PI*2,r=62+Math.random()*30;drops+=`<circle cx="${(Math.cos(a)*r).toFixed(1)}" cy="${(Math.sin(a)*r).toFixed(1)}" r="${(3+Math.random()*6).toFixed(1)}"/>`}
+    const c=paint[Math.floor(Math.random()*paint.length)];
+    const el=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    el.setAttribute('viewBox','-100 -100 200 200');el.setAttribute('width',size);el.setAttribute('height',size);
+    el.style.left=x+'px';el.style.top=y+'px';el.style.setProperty('--r',Math.floor(Math.random()*360)+'deg');
+    el.innerHTML=`<g fill="${c}">${'<path d="'+d+'Z"/>'}${drops}</g><ellipse cx="-14" cy="-16" rx="14" ry="8" fill="#fff" opacity=".28"/>`;
+    splats.appendChild(el);
+    while(splats.children.length>30)splats.firstElementChild.remove();
+  }
+  splash.addEventListener('pointerdown',e=>{const r=splash.getBoundingClientRect();splat(e.clientX-r.left,e.clientY-r.top,100+Math.random()*80)});
+  /* a few splats land on their own when the page opens */
+  const splashIO=new IntersectionObserver(es=>{
+    if(!es[0].isIntersecting)return;
+    splats.innerHTML='';
+    const W=splash.clientWidth,H=splash.clientHeight;
+    [[.78,.32,200],[.92,.75,150],[.6,.85,120],[.96,.1,110],[.68,.52,80]].forEach(([fx,fy,s],i)=>setTimeout(()=>splat(fx*W,fy*H,s*(W<600?.6:1)),300+i*260));
+  },{threshold:.4});
+  splashIO.observe(splash);
 }
 </script>
 </body>
 </html>
-Displaying Index final hope so.html.
+Displaying 2i392392030-100.html.
